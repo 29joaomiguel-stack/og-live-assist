@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Live Assist OG</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{--bg:#18181b;--panel:#222226;--panel2:#1d1d20;--line:#34343a;--text:#f4f4f5;--mut:#8b8b94;--acc:#9b6bff;--accbg:#2d2548;--ok:#34d399;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f4f6;--panel:#fff;--panel2:#f8f8fa;--line:#e1e1e6;--text:#18181b;--mut:#6b6b75;--accbg:#ede9fe;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f4f4f6;--panel:#fff;--panel2:#f8f8fa;--line:#e1e1e6;--text:#18181b;--mut:#6b6b75;--accbg:#ede9fe;color-scheme:light}
+:root[data-theme="dark"]{--bg:#18181b;--panel:#222226;--panel2:#1d1d20;--line:#34343a;--text:#f4f4f5;--mut:#8b8b94;--accbg:#2d2548}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:14px/1.45 Inter,system-ui,sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:12px 24px;border-bottom:1px solid var(--line)}
+.logo{width:24px;height:38px;background:var(--acc);-webkit-mask:url(data:image/png;base64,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) center/contain no-repeat;mask:url(data:image/png;base64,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) center/contain no-repeat;flex:none}
+header b{display:block;font-size:14px}header small{color:var(--mut);font-size:11px}
+.sp{flex:1}
+.pill{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;padding:7px 12px;font:600 12px Inter,sans-serif;cursor:pointer}
+.pill.ok{color:var(--ok);border-color:#1f6b4f;background:transparent;border-radius:99px}
+.wrap{display:grid;grid-template-columns:200px 1fr;gap:24px;max-width:1240px;margin:24px auto;padding:0 24px}
+nav{background:var(--panel2);border:1px solid var(--line);border-radius:24px;padding:16px 10px;align-self:start;position:sticky;top:16px}
+.logo.side{display:block;width:40px;height:64px;margin:6px auto 12px}
+nav small{display:block;color:var(--mut);font-size:10px;letter-spacing:.14em;padding:4px 12px 12px}
+nav button{all:unset;box-sizing:border-box;display:flex;gap:10px;align-items:center;width:100%;padding:11px 12px;border-radius:12px;color:var(--mut);cursor:pointer;margin-bottom:4px;font-weight:500}
+nav button:hover{color:var(--text)}
+nav button.on{background:var(--accbg);color:var(--acc)}
+nav button:focus-visible,.pill:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.hero{position:relative;border:1px solid var(--line);background:var(--panel);border-radius:28px;padding:44px 32px;overflow:hidden;min-height:170px;margin-bottom:28px}
+.hero small{color:var(--mut);font-size:10px;letter-spacing:.14em}
+.hero h1{font-size:30px;margin:10px 0 6px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--mut)}
+.cards3d{position:absolute;right:60px;top:20px;display:flex;gap:18px;perspective:700px}
+.c3{width:104px;height:104px;border-radius:16px;background:var(--panel2);border:1px solid var(--line);display:grid;place-content:center;text-align:center;gap:4px;transform:rotateY(-22deg) rotateX(8deg);box-shadow:8px 10px 0 -2px var(--line);font-weight:600;font-size:12px}
+.c3 i{font-style:normal;font-size:24px;color:var(--acc)}
+.c3 em{font-style:normal;font-size:9px;color:var(--mut);font-weight:400}
+.c3.hot{background:var(--accbg);border-color:var(--acc);transform:rotateY(-22deg) rotateX(8deg) translateY(-14px)}
+.c3.hot em{color:var(--ok)}
+h2{font-size:26px;font-weight:500;margin:0 0 4px;letter-spacing:-.02em}
+.top{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px;gap:12px;flex-wrap:wrap}
+.top span{color:var(--mut);font-size:12px}
+.eyebrow{color:var(--acc);font-size:11px;letter-spacing:.14em;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}
+.stat{border:1px solid var(--line);background:var(--panel2);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.stat small{display:block;color:var(--mut);font-size:10px;letter-spacing:.1em}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 5px #34d39922}
+.dot.off{background:var(--acc);box-shadow:0 0 0 5px #9b6bff22}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.col{display:grid;gap:18px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:22px;padding:22px}
+.card h3{margin:0;font-size:15px}
+.card .sub{color:var(--mut);font-size:12px;margin:2px 0 14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--mut);display:inline-flex;gap:6px;align-items:center}
+.inline{display:flex;gap:10px}
+input[type=text],input[type=number],textarea{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:13px 14px;font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:-1px}
+.btn{background:var(--acc);color:#170d33;border:0;border-radius:12px;padding:0 20px;font:700 13px Inter,sans-serif;cursor:pointer;min-height:44px}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.hint{color:var(--mut);font-size:11px;margin-top:8px}
+label.lbl{display:block;color:var(--mut);font-size:11px;font-weight:600;letter-spacing:.08em;margin:16px 0 6px}
+.sw{display:flex;gap:12px;align-items:center;margin:14px 0}
+.sw b{display:block;font-size:13px}.sw small{color:var(--mut);font-size:11px}
+.tg{appearance:none;width:44px;height:26px;border-radius:99px;background:var(--line);position:relative;cursor:pointer;flex:none;transition:background .15s}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s}
+.tg:checked{background:var(--acc)}.tg:checked::after{transform:translateX(18px)}
+.tg:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.sl{display:flex;gap:14px;align-items:center}.sl output{min-width:34px;text-align:right;font-weight:600}
+.item{display:flex;gap:12px;align-items:center;border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.av{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#8b5cf6,#5b21b6);display:grid;place-items:center;color:#fff;font-weight:700}
+.item b{display:block}.item small{color:var(--mut);font-size:11px}.item .r{margin-left:auto;font-weight:700;font-size:12px;color:var(--mut)}
+.empty{text-align:center;color:var(--mut);padding:26px 0;font-size:13px}
+.big{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.mono{font-family:ui-monospace,Menlo,monospace}
+section{display:none}section.on{display:block}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--panel);border:1px solid var(--line);padding:10px 16px;border-radius:12px;opacity:0;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;padding:0 14px}nav{position:static;display:flex;overflow-x:auto;padding:8px;gap:4px}nav small{display:none}nav button{width:auto;white-space:nowrap}.cards3d{display:none}.grid,.stats{grid-template-columns:1fr}header{padding:10px 14px}header .hide{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" role="img" aria-label="OG"></div>
+  <div><b>Live Assist OG</b><small>by Studio</small></div>
+  <div class="sp"></div>
+  <span class="pill ok hide">17d 6h</span>
+  <button class="pill hide" id="theme">Tema</button>
+  <button class="pill hide">Tour inicial</button>
+  <button class="pill">Sair</button>
+</header>
+<div class="wrap">
+<nav aria-label="Workspace">
+  <div class="logo side" role="img" aria-label="OG"></div>
+  <small>WORKSPACE</small>
+  <button class="on" data-t="con">🔗 Conexões</button>
+  <button data-t="aut">⚡ Automações</button>
+  <button data-t="fil">☰ Fila</button>
+  <button data-t="fee">💬 Feed</button>
+  <button data-t="aju">⚙ Ajustes</button>
+</nav>
+<main>
+  <div class="hero">
+    <small>LIVE ASSIST OG / WORKSPACE</small>
+    <h1>Seu setup. Seu ritmo.</h1>
+    <p>Uma central para tudo acontecer.</p>
+    <div class="cards3d" aria-hidden="true">
+      <div class="c3"><i>✦</i>Extensão<em>Não pareado</em></div>
+      <div class="c3 hot"><i>⚡</i>Auto Nick<em>Ativado</em></div>
+      <div class="c3"><i>◉</i>Live<em>Offline</em></div>
+    </div>
+  </div>
+
+  <section id="con" class="on">
+    <div class="top"><div><div class="eyebrow">CENTRAL DA LIVE</div><h2>Conexões</h2></div><span>Extensão, live, saldo e envio manual.</span></div>
+    <div class="stats">
+      <div class="stat"><span class="dot"></span><div><small>SISTEMA</small><b>online</b></div></div>
+      <div class="stat"><span>🛡</span><div><small>ASSINATURA</small><b>Ativa</b></div></div>
+      <div class="stat"><span>⏱</span><div><small>RESTANTE</small><b>17d 6h 10min</b></div></div>
+    </div>
+    <div class="grid">
+      <div class="col">
+        <div class="card"><div class="row"><h3>Extensão</h3><span class="tag" id="extTag"><span class="dot off" id="extDot" style="width:7px;height:7px;box-shadow:none"></span><span id="extTxt">desconectada</span></span></div>
+          <p class="sub">Conecte sua aba do navegador.</p>
+          <div class="inline"><input type="text" id="pairCode" class="mono" placeholder="CÓDIGO (8 DÍGITOS)" maxlength="8" autocapitalize="characters"><button class="btn" id="pairBtn">Parear</button></div>
+          <p class="hint">Abra a extensão, copie o código e cole aqui.</p></div>
+        <div class="card"><div class="row"><h3>Live</h3><span class="tag"><span class="dot off" id="ttDot" style="width:7px;height:7px;box-shadow:none"></span><span id="ttTxt">idle</span></span></div>
+          <p class="sub">Sua live pública, pelo @ do perfil.</p>
+          <div class="inline"><input type="text" id="liveUser" value="@seuperfil"><button class="btn" id="liveBtn">Conectar</button></div>
+          <p class="hint">Inicie a live antes de conectar.</p></div>
+        <div class="card"><div class="row"><h3>Últimos nicks</h3><span class="tag">3</span></div>
+          <p class="sub">Salvos automaticamente nesta conta.</p>
+          <div class="item"><div class="av">M</div><div><b>@mystica768</b><small>chat · 3d atrás</small></div><span class="r">1K</span></div>
+          <div class="item"><div class="av">A</div><div><b>@ana2bo9</b><small>chat · 3d atrás</small></div><span class="r">1K</span></div>
+          <div class="item"><div class="av">Y</div><div><b>@yuna456469</b><small>chat · 3d atrás</small></div><span class="r">1K</span></div></div>
+      </div>
+      <div class="col">
+        <div class="card"><div class="row"><h3>Saldo</h3><span class="tag">125.3K</span></div>
+          <p class="sub">Seu saldo para os próximos envios.</p>
+          <div class="inline"><input type="text" value="125,321"><button class="btn" data-toast="Saldo aplicado">Aplicar</button></div></div>
+        <div class="card"><div class="sw" style="margin:0"><input type="checkbox" class="tg" aria-label="Modo presente"><div><b>Modo presente</b><small>item no lugar de crédito</small></div><span class="tag" style="margin-left:auto">Plus</span></div></div>
+        <div class="card"><h3>Envio manual</h3><p class="sub">Envie um nick quando quiser.</p>
+          <div class="inline"><input type="text" id="mNick" placeholder="usuário"><input type="text" id="mAmt" value="100,000" style="max-width:130px"><button class="btn" id="mSend">Enviar</button></div></div>
+        <div class="card"><div class="row"><h3>Fila rápida</h3><span class="tag" id="qTag">0 na fila</span></div><p class="sub">Acompanhe os próximos envios.</p>
+          <div id="qList"><div class="empty">Fila vazia.</div></div>
+          <div class="inline"><button class="btn ghost" id="qClear" style="flex:1">Limpar fila</button><button class="btn ghost" id="qPause" style="flex:1">Pausar tudo</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aut">
+    <div class="top"><div><h2>Automações</h2></div><span>Sua live no automático, mesmo com o painel fechado.</span></div>
+    <div class="grid">
+      <div class="col">
+        <div class="card">
+          <div class="sw" style="margin-top:0"><input type="checkbox" class="tg" checked aria-label="Auto Nick"><div><b>Auto Nick</b><small>Nicks do chat, direto para a fila.</small></div></div>
+          <label class="lbl">VALOR POR NICK</label><input type="text" value="1,000">
+          <div class="sw"><input type="checkbox" class="tg" checked aria-label="Auto envio"><div><b>Envio automático</b><small>seleciona e envia ao aparecer</small></div></div>
+          <div class="sw"><input type="checkbox" class="tg" aria-label="Só quem segue"><div><b>Só quem segue</b><small>ignora quem não segue</small></div></div>
+          <label class="lbl">INTERVALO ENTRE ENVIOS</label>
+          <div class="sl"><input type="range" min="1" max="30" value="5" data-out="o1"><output id="o1">5s</output></div>
+        </div>
+        <div class="card">
+          <div class="sw" style="margin-top:0"><input type="checkbox" class="tg" checked aria-label="Presentes"><div><b>Prioridade para presentes</b><small>presente = prioridade na fila</small></div></div>
+          <label class="lbl">MÍNIMO DE MOEDAS</label><input type="number" value="1">
+          <label class="lbl">VALOR POR MOEDA</label><input type="number" value="0">
+          <label class="lbl">INTERVALO ENTRE ENVIOS</label>
+          <div class="sl"><input type="range" min="1" max="30" value="4" data-out="o2"><output id="o2">4s</output></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="sw" style="margin:0"><input type="checkbox" class="tg" aria-label="Auto List"><div><b>Auto List</b><small>envia para uma lista de nicks, sozinho</small></div></div><span class="tag" id="cnt">0</span></div>
+        <label class="lbl">VALOR POR NICK</label><input type="number" value="0">
+        <label class="lbl">INTERVALO ENTRE ENVIOS</label>
+        <div class="sl"><input type="range" min="1" max="30" value="8" data-out="o3"><output id="o3">8s</output></div>
+        <label class="lbl">GERAR NICKS</label>
+        <div class="inline"><input type="text" id="pre" placeholder="prefixo, ex: live"><input type="number" id="qtd" value="10" style="max-width:90px"><button class="btn ghost" id="gen">Gerar</button></div>
+        <label class="lbl">LISTA (UM POR LINHA)</label>
+        <textarea id="lst" rows="7" placeholder="live1&#10;live2&#10;live3"></textarea>
+        <div class="inline" style="margin-top:12px"><button class="btn ghost" id="clr">Limpar</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fil">
+    <div class="top"><div><h2>Fila</h2></div><span>Ritmo, repetidos e filtros.</span></div>
+    <div class="grid">
+      <div class="card"><h3>Digitação e ritmo</h3><p class="sub">Intervalo dos envios.</p>
+        <div class="sw"><input type="checkbox" class="tg" checked aria-label="Instantâneo"><div><b>Nick instantâneo</b><small>preenche tudo de uma vez</small></div></div>
+        <label class="lbl">INTERVALO ENTRE PESSOAS</label>
+        <div class="sl"><input type="range" min="1" max="20" value="3" data-out="o4"><output id="o4">3s</output></div>
+        <div class="sw"><input type="checkbox" class="tg" checked aria-label="Busca"><div><b>Busca sempre aberta</b><small>modal vazio quando a fila fica ociosa</small></div></div></div>
+      <div class="col">
+        <div class="card"><h3>Repetidos e cooldown</h3><p class="sub">Defina quem pode repetir na fila.</p>
+          <div class="sw" style="margin-top:0"><input type="checkbox" class="tg" checked aria-label="Repetidos"><div><b>Permitir repetidos</b><small>só com poucos viewers</small></div></div>
+          <label class="lbl">ESPERA PARA REPETIR</label>
+          <div class="sl"><input type="range" min="0" max="300" value="60" data-out="o5" data-u="s"><output id="o5">60s</output></div>
+          <label class="lbl">POUCOS VIEWERS ATÉ</label><input type="number" value="25"></div>
+        <div class="card"><h3>Filtros</h3><p class="sub">Ignore spam e bloqueie palavras.</p>
+          <div class="sw" style="margin-top:0"><input type="checkbox" class="tg" checked aria-label="Auto ignore"><div><b>Auto ignore</b><small>remove spam antes de validar</small></div></div>
+          <label class="lbl">BLACKLIST (VÍRGULA)</label><input type="text" placeholder="ex: admin, free, .gg"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fee">
+    <div class="top"><div><h2>Live feed</h2></div><span>Chat, presentes e envios em tempo real.</span></div>
+    <div class="card" style="max-width:720px;margin:auto"><div class="row"><div><h3>Eventos</h3><p class="sub" style="margin-bottom:0">Atualiza automaticamente.</p></div>
+      <div class="inline"><button class="pill">Tudo</button><button class="pill">🎁</button><button class="pill">✓ Enviados</button></div></div>
+      <div class="empty" id="feedBox" style="padding:50px 0">Sem eventos ainda.</div></div>
+  </section>
+
+  <section id="aju">
+    <div class="top"><div><h2>Ajustes</h2></div><span>Assinatura, chave da API e tema do painel.</span></div>
+    <div class="grid">
+      <div class="card"><div class="row"><h3>Assinatura</h3><span class="tag" style="color:var(--ok);border-color:#1f6b4f">Ativa</span></div><p class="sub">Mensal</p>
+        <div class="item" style="display:block;padding:16px"><small>TEMPO RESTANTE</small><div class="big">faltam 17d 6h 7min</div></div>
+        <div class="row" style="margin-top:14px"><span style="color:var(--mut)">Vence em</span><b>12/12/2026 20:34</b></div></div>
+      <div class="card"><div class="row"><h3>Chave da API</h3><span class="tag">nenhuma</span></div><p class="sub">Consulte sua assinatura fora do painel.</p>
+        <button class="btn" style="width:100%" data-toast="Chave gerada">Gerar chave</button>
+        <div class="item mono" style="display:block;margin-top:14px;font-size:11px"><small>EXEMPLO</small><br>GET /api/v1/me<br>Authorization: Bearer &lt;sua chave&gt;</div></div>
+      <div class="card"><h3>Seu workspace</h3><p class="sub">Tema, cores, abas e espaçamento.</p><button class="btn ghost" id="theme2">Alternar tema</button></div>
+      <div class="card"><h3>Servidor</h3><p class="sub">URL do servidor que lê a live e fala com a extensão. Deixe vazio se o painel já é servido por ele.</p>
+        <div class="inline"><input type="text" id="srvIn" placeholder="https://seu-app.discloud.app"><button class="btn" id="srvSave">Salvar</button></div></div>
+      <div class="card"><h3>Sobre</h3><div class="row" style="margin-top:12px"><span style="color:var(--mut)">Versão do painel</span><b>1.0.0</b></div></div>
+    </div>
+  </section>
+</main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+var navB=document.querySelectorAll('nav button'),secs=document.querySelectorAll('section');
+navB.forEach(function(b){b.onclick=function(){navB.forEach(function(x){x.classList.toggle('on',x===b)});secs.forEach(function(s){s.classList.toggle('on',s.id===b.dataset.t)})}});
+document.querySelectorAll('input[type=range]').forEach(function(r){r.oninput=function(){document.getElementById(r.dataset.out).textContent=r.value+'s'}});
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},1800)}
+document.querySelectorAll('[data-toast]').forEach(function(b){b.onclick=function(){toast(b.dataset.toast)}});
+var lst=document.getElementById('lst'),cnt=document.getElementById('cnt');
+function upd(){cnt.textContent=lst.value.split('\n').filter(function(x){return x.trim()}).length}
+lst.oninput=upd;
+document.getElementById('gen').onclick=function(){var p=document.getElementById('pre').value.trim()||'live',n=Math.min(200,+document.getElementById('qtd').value||10),a=[];for(var i=1;i<=n;i++)a.push(p+i);lst.value=a.join('\n');upd();toast(n+' nicks gerados')};
+document.getElementById('clr').onclick=function(){lst.value='';upd()};
+function flip(){var r=document.documentElement,d=r.getAttribute('data-theme');
+ var light=d?d==='light':matchMedia('(prefers-color-scheme: light)').matches;
+ r.setAttribute('data-theme',light?'dark':'light')}
+document.getElementById('theme').onclick=flip;document.getElementById('theme2').onclick=flip;
+
+var ws,paired=false;
+function setExt(on,txt){document.getElementById('extDot').className='dot'+(on?'':' off');document.getElementById('extTxt').textContent=txt}
+function feed(m){var b=document.getElementById('feedBox');if(b.classList.contains('empty')){b.classList.remove('empty');b.style.padding='10px 0';b.style.textAlign='left';b.innerHTML=''}
+ var d=document.createElement('div');d.className='item';d.textContent=new Date().toLocaleTimeString()+'  '+m;b.prepend(d)}
+function srv(){var s='';try{s=new URLSearchParams(location.search).get('server')||localStorage.getItem('og_srv')||''}catch(x){}return s.trim().replace(/\/+$/,'')}
+function wsUrl(){var s=srv();if(!s)return (location.protocol==='https:'?'wss://':'ws://')+location.host+'/ws?role=panel';
+ if(!/^[a-z]+:\/\//i.test(s))s='https://'+s;return s.replace(/^http/i,'ws')+'/ws?role=panel'}
+function conn(){ws=new WebSocket(wsUrl());
+ ws.onclose=function(){paired=false;setExt(false,'sem servidor');setTimeout(conn,2000)};
+ ws.onopen=function(){setExt(false,'desconectada');var c=sessionStorage.getItem('og_code');if(c)ws.send(JSON.stringify({t:'pair',code:c}))};
+ ws.onmessage=function(e){var m=JSON.parse(e.data);
+  if(m.t==='paired'){paired=true;setExt(true,'conectada');toast('Extensão pareada');feed('Extensão pareada')}
+  else if(m.t==='unpaired'){paired=false;setExt(false,'desconectada');feed('Extensão desconectada')}
+  else if(m.t==='error'){toast(m.msg)}
+  else if(m.t==='tt:status'){ttStatus(m)}
+  else if(m.t==='tt:nick'){onNick(m)}
+  else if(m.t==='ack'){feed('Extensão confirmou: '+m.name+(m.info?' ('+m.info+')':''))}}}
+try{conn()}catch(x){}
+document.getElementById('pairBtn').onclick=function(){var c=document.getElementById('pairCode').value.trim().toUpperCase();if(c.length!==8){toast('O código tem 8 caracteres');return}
+ try{sessionStorage.setItem('og_code',c)}catch(x){}
+ if(ws&&ws.readyState===1)ws.send(JSON.stringify({t:'pair',code:c}));else toast('Servidor indisponível')};
+document.getElementById('mSend').onclick=function(){if(!paired){toast('Pareie a extensão primeiro');return}
+ var n=document.getElementById('mNick').value.trim();if(!n){toast('Informe o usuário');return}
+ ws.send(JSON.stringify({t:'cmd',name:'nick',data:{nick:n,amount:document.getElementById('mAmt').value}}));feed('Enviado: '+n)};
+
+var q=[],qPaused=false,lastSend=0,liveOn=false;
+function ttStatus(m){var on=m.state==='live';liveOn=on||m.state==='connecting';
+ document.getElementById('ttDot').className='dot'+(on?'':' off');
+ document.getElementById('ttTxt').textContent={idle:'idle',connecting:'conectando…',live:'ao vivo',offline:'offline',error:'erro'}[m.state]||m.state;
+ document.getElementById('liveBtn').textContent=liveOn?'Parar':'Conectar';
+ if(m.state==='live'){toast('Conectado em '+m.msg);feed('Lendo o chat de '+m.msg)}
+ else if(m.msg&&m.state!=='idle'){toast(m.msg)}}
+function qUI(){var l=document.getElementById('qList');document.getElementById('qTag').textContent=q.length+' na fila';
+ if(!q.length){l.innerHTML='<div class="empty">Fila vazia.</div>';return}
+ l.innerHTML='';q.slice(0,6).forEach(function(i){var d=document.createElement('div'),a=document.createElement('div'),b=document.createElement('div'),s=document.createElement('small'),r=document.createElement('span');
+  d.className='item';a.className='av';a.textContent=i.nick[0].toUpperCase();s.textContent='@'+i.from;b.innerHTML='<b></b>';b.firstChild.textContent=i.nick;b.appendChild(s);r.className='r';r.textContent=i.amount;d.append(a,b,r);l.appendChild(d)})}
+function onNick(m){var tg=document.querySelectorAll('#aut .tg');if(!tg[0].checked)return;
+ q.push({nick:m.nick,from:m.from,amount:document.querySelector('#aut input[type=text]').value});feed(m.nick+' entrou na fila (@'+m.from+')');qUI()}
+setInterval(function(){var tg=document.querySelectorAll('#aut .tg');if(!paired||qPaused||!q.length||!tg[1].checked)return;
+ var gap=(+document.getElementById('o1').textContent.replace('s','')||5)*1000;if(Date.now()-lastSend<gap)return;
+ var i=q.shift();lastSend=Date.now();ws.send(JSON.stringify({t:'cmd',name:'nick',data:{nick:i.nick,amount:i.amount}}));feed('Enviado: '+i.nick);qUI()},500);
+document.getElementById('srvIn').value=srv();
+document.getElementById('srvSave').onclick=function(){try{localStorage.setItem('og_srv',document.getElementById('srvIn').value.trim())}catch(x){}toast('Servidor salvo');if(ws)ws.close()};
+document.getElementById('liveBtn').onclick=function(){if(!ws||ws.readyState!==1){toast('Servidor indisponível');return}
+ if(liveOn){ws.send(JSON.stringify({t:'tt:disconnect'}));return}
+ ws.send(JSON.stringify({t:'tt:connect',user:document.getElementById('liveUser').value}))};
+document.getElementById('qClear').onclick=function(){q=[];qUI()};
+document.getElementById('qPause').onclick=function(){qPaused=!qPaused;this.textContent=qPaused?'Retomar':'Pausar tudo'};
+})();
+</script>
+</body>
+</html>

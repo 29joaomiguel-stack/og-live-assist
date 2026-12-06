@@ -1,0 +1,1 @@
+{"name":"live-assist-og-server","version":"1.2.0","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"},"dependencies":{"ws":"^8.18.0"},"optionalDependencies":{"tiktok-live-connector":"*"}}
